@@ -1,2 +1,2 @@
-# Repositorio-Guias-Implementacion
-En este repsitorio se encontrara lo desarollado en Clasesde Diseño de Sistemas de Información en Salud
+# CursoGuias
+Es el repo de lo aprendido en el curso.... vamos bien
